@@ -1,0 +1,8 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colunas de fração igual */
+    gap: 8px;
+    width: 300px;
+    margin: 20px auto;
+}
+.grid div { background: #007bff; color: white; padding: 20px; text-align: center; }

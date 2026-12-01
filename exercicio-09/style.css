@@ -1,0 +1,8 @@
+body {
+    display: flex;
+    justify-content: center; /* Alinha horizontalmente */
+    align-items: center;     /* Alinha verticalmente */
+    min-height: 100vh;       /* Altura mínima da tela */
+    margin: 0;
+}
+.caixa { background: #eee; padding: 20px; }

@@ -1,0 +1,2 @@
+form { display: flex; flex-direction: column; gap: 10px; max-width: 300px; margin: 20px auto; }
+input, select, textarea { padding: 5px; }

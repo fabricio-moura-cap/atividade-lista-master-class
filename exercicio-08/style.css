@@ -1,0 +1,10 @@
+.card { width: 250px; padding: 15px; margin: 20px auto; border: 1px solid #ccc; text-align: center; }
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.btn:hover { background-color: #0056b3; color: #fff; }

@@ -1,0 +1,3 @@
+#titulo { text-align: center; }
+.destaque { background-color: yellow; font-weight: bold; }
+/* #titulo é único (ID). .destaque é reutilizável (classe). */
